@@ -309,7 +309,7 @@
 				<p>
 					This project requires VDH &ndash; Culpeper Field Office &ndash; Project Summary Report <strong
 						><u>by date for drawings above</u></strong
-					> (see website for form).
+					> (see website for form). Send to Frederick Water ONLY; Email completed copy to <a href="mailto:admin@frederickwater.com">admin@frederickwater.com</a>.
 				</p>
 			</div>
 		</div>
